@@ -6474,6 +6474,168 @@ footer .footer-top p {
   transform: scale(1.08);
 }
 
+/* Compact Navbar Height */
+#header_main {
+  padding: 4px 0 !important;
+}
+
+#header_main .logo-img {
+  max-height: 62px !important;
+  max-width: 210px !important;
+}
+
+#header_main .header-main-nav ul.themability_megamenu > li > a {
+  padding-top: 10px !important;
+  padding-bottom: 10px !important;
+}
+
+/* Tight Section Spacing & Clean Card Alignment */
+#About,
+#Collections,
+#Services,
+#WhyChooseUs,
+#CustomerFeedback,
+footer#Contact {
+  margin-top: 18px !important;
+  padding-top: 0 !important;
+}
+
+#About .box-content {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+#About .page-title.toggled,
+#Collections .page-title.toggled {
+  margin-top: 0 !important;
+  margin-bottom: 12px !important;
+}
+
+#About .news-html3 .container {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+#About .news-html3 .themability-newsletter-form {
+  padding: 20px 24px !important;
+  border: 1px solid #eee4d3 !important;
+  border-radius: 12px !important;
+  box-shadow: none !important;
+}
+
+#About .news-html3 .news-inner {
+  padding: 0 !important;
+  background: transparent !important;
+}
+
+#About .news-html3 .themabilitynewsletterblock,
+#About .news-html3 .news-inner,
+#About .news-html3 .box-content {
+  border: none !important;
+  box-shadow: none !important;
+}
+
+#About #bannerCarousel .banner2 {
+  border-radius: 12px;
+  overflow: hidden;
+  max-height: 360px;
+}
+
+#About #bannerCarousel .inner1 img {
+  height: 360px !important;
+  width: 100% !important;
+  object-fit: fill !important;
+  display: block;
+}
+
+@media (max-width: 991px) {
+  #About #bannerCarousel .banner2 {
+    max-height: 300px;
+  }
+  #About #bannerCarousel .inner1 img {
+    height: 300px !important;
+  }
+}
+
+/* Remove extra gap between section heading letters and diamond divider */
+.page-title.toggled {
+  margin-top: 0 !important;
+  margin-bottom: 10px !important;
+}
+
+.page-title.toggled h3 {
+  padding-bottom: 0 !important;
+  margin-bottom: 0 !important;
+  line-height: 1.15 !important;
+}
+
+.page-title.toggled h3:after {
+  margin: 6px 0 0 0 !important;
+  height: 22px !important;
+}
+
+.latest-marquee-wrapper {
+  padding: 6px 0 !important;
+}
+
+.collections-showcase-section {
+  padding: 20px 24px 18px !important;
+  margin-top: 12px !important;
+}
+
+.collections-showcase-section .mb-4 {
+  margin-bottom: 12px !important;
+}
+
+.collections-subtitle {
+  margin-bottom: 16px !important;
+}
+
+.collections-showcase-section .explore-btn-wrap {
+  margin-top: 6px !important;
+}
+
+.royal-section-box {
+  padding: 26px 24px !important;
+}
+
+.royal-section-subtitle {
+  margin-bottom: 22px !important;
+}
+
+.royal-services-grid {
+  padding-top: 18px !important;
+}
+
+.royal-tagline {
+  margin-top: 16px !important;
+}
+
+.feedback-marquee-wrapper {
+  padding: 6px 0 !important;
+}
+
+/* Full-width straight gold line under Footer Headings */
+footer h5.toggled {
+  display: block !important;
+  width: 100% !important;
+  padding-bottom: 8px !important;
+  margin-bottom: 12px !important;
+  border-bottom: 2px solid #c38f51 !important;
+  text-align: center !important;
+}
+
+footer h5.toggled::after,
+footer h5.toggled::before {
+  display: none !important;
+  content: none !important;
+}
+
+footer .position-footer-left {
+  display: block !important;
+  width: 100% !important;
+}
+
 .footer-quick-links a:hover {
   color: #c38f51;
 }
