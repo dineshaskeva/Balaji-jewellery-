@@ -6636,6 +6636,27 @@ footer .position-footer-left {
   width: 100% !important;
 }
 
+/* White background & non-red icons for Services and Customer Feedback only */
+#Services .royal-section-box,
+#CustomerFeedback .royal-section-box {
+  background: #fff !important;
+  border-color: #eee4d3 !important;
+}
+
+#Services .royal-service-card,
+#CustomerFeedback .royal-feedback-card {
+  background: #fff !important;
+  border-color: #e6c996 !important;
+}
+
+#Services .royal-icon-badge,
+#CustomerFeedback .royal-icon-badge {
+  background: #fff !important;
+  border: 2px solid #c38f51 !important;
+  color: #c38f51 !important;
+  box-shadow: 0 0 0 4px #fff, 0 4px 10px rgba(0, 0, 0, 0.08) !important;
+}
+
 .footer-quick-links a:hover {
   color: #c38f51;
 }
