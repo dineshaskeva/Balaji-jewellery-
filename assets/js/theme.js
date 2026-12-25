@@ -17,6 +17,7 @@
     navText: ['<i class="home-demo fa fa-angle-left">', '<i class="home-demo fa fa-angle-right">'],
     dots: true,
     autoplay: true,
+    animateOut: 'fadeOut',
     smartSpeed: 900,
     autoplayTimeout: 10000,
     autoplayHoverPause: false,
